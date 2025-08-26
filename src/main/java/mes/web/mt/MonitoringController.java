@@ -61,7 +61,7 @@ public class MonitoringController {
 		return mav;
 	}
 	
-	// mtsc0040 페이지
+	// mtsc0050 페이지
 	@RequestMapping(value = "/mt/mtsc0050", method = RequestMethod.GET)
 	public ModelAndView mtsc0050(ModelAndView mav, HttpServletRequest request) {
 		logger.info("page : /mt/mtsc0050");
